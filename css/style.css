@@ -1,0 +1,262 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* TEMA CLARO */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #444;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #f4a261;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: white;
+    display: block;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ddd;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #e76f51;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f4a261;
+    color: white;
+}
+
+/* BOTÃO DE TEMA */
+#alternarTema {
+    background-color: white;
+    color: #444;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#alternarTema:hover {
+    background-color: #fff0df;
+}
+
+/* BOTÕES DE AÇÃO */
+.btn-editar,
+.btn-cancelar {
+    border: none;
+    padding: 10px 18px;
+    margin: 8px 5px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-editar {
+    background-color: #2a9d8f;
+}
+
+.btn-editar:hover {
+    background-color: #21867a;
+}
+
+.btn-cancelar {
+    background-color: #e76f51;
+}
+
+.btn-cancelar:hover {
+    background-color: #d65b40;
+}
+
+/* FORMULÁRIOS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+form label {
+    font-weight: bold;
+    color: #555;
+}
+
+form input,
+form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 100%;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #2a9d8f;
+}
+
+form button {
+    background-color: #f4a261;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e76f51;
+}
+
+/* CARTÕES DE AGENDAMENTO */
+#listaAgendamentos > div {
+    background-color: #fff8f0;
+    border: 1px solid #f4d5bd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    text-align: left;
+}
+
+#listaAgendamentos p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+#listaAgendamentos hr {
+    display: none;
+}
+
+.lista-agendamentos h2 {
+    margin-bottom: 20px;
+}
+
+/* PESQUISA E FILTROS */
+.filtros-agendamentos {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.filtros-agendamentos h3 {
+    margin-bottom: 15px;
+}
+
+/* TEMA ESCURO */
+body.tema-escuro {
+    background-color: #222831;
+    color: #eeeeee;
+}
+
+body.tema-escuro section {
+    background-color: #393e46;
+    box-shadow: 0 2px 8px #111;
+}
+
+body.tema-escuro section h2 {
+    color: #ffb37b;
+}
+
+body.tema-escuro form label {
+    color: #eeeeee;
+}
+
+body.tema-escuro form input,
+body.tema-escuro form select,
+body.tema-escuro .filtros-agendamentos input,
+body.tema-escuro .filtros-agendamentos select {
+    background-color: #222831;
+    color: white;
+    border: 1px solid #666;
+}
+
+body.tema-escuro #listaAgendamentos > div {
+    background-color: #222831;
+    border-color: #666;
+    color: white;
+}
+
+body.tema-escuro #alternarTema {
+    background-color: #222831;
+    color: white;
+}
+
+body.tema-escuro footer {
+    background-color: #171b20;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    section {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    #listaAgendamentos > div {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .btn-editar,
+    .btn-cancelar {
+        padding: 10px 14px;
+    }
+}

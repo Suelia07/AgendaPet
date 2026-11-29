@@ -1,0 +1,22 @@
+
+{
+  "name": "agenda-pet",
+  "version": "1.0.0",
+  "description": "Sistema de agendamentos do Patinhas & Cia.",
+  "main": "js/app.js",
+  "scripts": {
+    "start": "live-server index.html",
+    "validar": "node --check js/app.js && node --check js/classes.js"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": [
+    "AgendaPet",
+    "petshop",
+    "agendamentos"
+  ],
+  "author": "Patinhas & Cia.",
+  "license": "ISC",
+  "type": "module"
+}

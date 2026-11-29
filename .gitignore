@@ -1,0 +1,19 @@
+
+# Dependências do Node.js
+node_modules/
+
+# Arquivos temporários
+*.log
+npm-debug.log*
+
+# Configurações pessoais do VS Code
+.vscode/
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos de ambiente e senhas
+.env
+.env.*
+!.env.example

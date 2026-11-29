@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="AgendaPet - Agendamentos e cuidados para seu pet no Patinhas & Cia.">
+
+    <title>AgendaPet | Patinhas & Cia.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐾 AgendaPet</h1>
+        <p>Patinhas & Cia. - Cuidando com carinho!</p>
+
+        <!-- RELÓGIO DIGITAL -->
+        <p id="relogio" aria-live="off">00:00:00</p>
+
+        <!-- BOTÃO DE TEMA -->
+        <button type="button" id="alternarTema">
+            🌙 Ativar tema escuro
+        </button>
+    </header>
+
+    <main>
+
+        <section class="boas-vindas">
+            <h2>Bem-vindo ao AgendaPet!</h2>
+            <p>Organize os cuidados e agendamentos do seu pet.</p>
+        </section>
+
+        <!-- CADASTRO DO PET -->
+        <section class="cadastro">
+
+            <h2>🐶 Cadastro do Pet</h2>
+
+            <form id="formPet">
+
+                <label for="tutor">Nome do tutor:</label>
+                <input type="text" id="tutor" name="tutor"
+                    minlength="2" autocomplete="name" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone"
+                    minlength="10" maxlength="15"
+                    pattern="[0-9()+\- ]{10,15}"
+                    placeholder="(48) 99999-9999"
+                    autocomplete="tel"
+                    title="Digite um telefone válido com DDD."
+                    required>
+
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" name="cep"
+                    maxlength="9" placeholder="00000-000"
+                    pattern="[0-9]{5}-?[0-9]{3}"
+                    title="Digite um CEP válido com 8 números."
+                    required>
+
+                <label for="rua">Rua:</label>
+                <input type="text" id="rua" name="rua" required>
+
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" name="bairro" required>
+
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade" required>
+
+                <label for="estado">Estado:</label>
+                <input type="text" id="estado" name="estado" required>
+
+                <label for="nomePet">Nome do pet:</label>
+                <input type="text" id="nomePet" name="nomePet"
+                    minlength="2" required>
+
+                <label for="especie">Espécie:</label>
+                <select id="especie" name="especie" required>
+                    <option value="">Selecione</option>
+                    <option value="Cachorro">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                </select>
+
+                <label for="raca">Raça:</label>
+                <input type="text" id="raca" name="raca"
+                    minlength="2" required>
+
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade"
+                    min="0" step="1" required>
+
+                <button type="submit">Cadastrar Pet</button>
+
+            </form>
+
+            <p id="mensagem" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <!-- AGENDAMENTO -->
+        <section class="agendamento">
+
+            <h2>📅 Agendamento de Serviços</h2>
+
+            <form id="formAgendamento">
+
+                <label for="petAgendamento">Nome do pet:</label>
+                <input type="text" id="petAgendamento"
+                    name="petAgendamento" minlength="2" required>
+
+                <label for="servico">Serviço:</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione</option>
+                    <option value="Banho">Banho</option>
+                    <option value="Tosa">Tosa</option>
+                    <option value="Banho e Tosa">Banho e Tosa</option>
+                    <option value="Hidratação">Hidratação</option>
+                    <option value="Corte de Unhas">Corte de Unhas</option>
+                    <option value="Escovação">Escovação</option>
+                    <option value="Limpeza de Ouvidos">Limpeza de Ouvidos</option>
+                    <option value="Desembolo de Pelos">Desembolo de Pelos</option>
+                </select>
+
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data" required>
+
+                <p id="avisoFeriado" role="status"
+                    aria-live="polite"></p>
+
+                <label for="horario">Horário:</label>
+                <input type="time" id="horario"
+                    name="horario" required>
+
+                <button type="submit">Agendar Serviço</button>
+
+            </form>
+
+            <p id="mensagemAgendamento"
+                role="status" aria-live="polite"></p>
+
+        </section>
+
+        <!-- LISTA DE AGENDAMENTOS -->
+        <section class="lista-agendamentos">
+
+            <h2>📋 Lista de Agendamentos</h2>
+
+            <!-- ÁREA DE LEMBRETES -->
+            <div id="areaLembretes" role="status" aria-live="polite">
+                <p>🐾 Nenhum lembrete no momento.</p>
+            </div>
+
+            <!-- PESQUISA E FILTROS -->
+            <div class="filtros-agendamentos">
+
+                <h3>Pesquisar agendamentos</h3>
+
+                <label for="buscaAgendamento">
+                    Buscar por nome do pet ou serviço:
+                </label>
+
+                <input
+                    type="search"
+                    id="buscaAgendamento"
+                    placeholder="Digite o nome do pet ou serviço..."
+                >
+
+                <label for="filtroData">
+                    Filtrar por data:
+                </label>
+
+                <input
+                    type="date"
+                    id="filtroData"
+                >
+
+                <label for="filtroStatus">
+                    Filtrar por status:
+                </label>
+
+                <select id="filtroStatus">
+                    <option value="todos">Todos os agendamentos</option>
+                    <option value="Agendado">Agendados</option>
+                    <option value="Concluído">Concluídos</option>
+                </select>
+
+                <button type="button" id="limparFiltros">
+                    Limpar filtros
+                </button>
+
+            </div>
+
+            <div id="listaAgendamentos">
+                <p>Nenhum agendamento cadastrado ainda.</p>
+            </div>
+
+            <!-- BOTÃO DE EXPORTAÇÃO -->
+            <button type="button" id="exportarJSON">
+                Exportar agendamentos em JSON
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Patinhas & Cia. © 2026</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>

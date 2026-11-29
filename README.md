@@ -1,0 +1,106 @@
+
+# 🐾 AgendaPet – Patinhas & Cia.
+
+## Sobre o projeto
+
+O AgendaPet é um sistema web desenvolvido para facilitar o gerenciamento de agendamentos de um pet shop.
+
+O sistema permite cadastrar pets, consultar serviços, registrar agendamentos e acompanhar os atendimentos de forma simples e organizada.
+
+## Funcionalidades
+
+- Cadastro de pets.
+- Cadastro de agendamentos.
+- Edição e cancelamento de agendamentos.
+- Catálogo de serviços carregado por arquivo JSON.
+- Consulta automática de endereço pelo CEP.
+- Consulta de feriados nacionais.
+- Verificação de conflitos de horários.
+- Pesquisa e filtros de agendamentos.
+- Atualização do status dos atendimentos.
+- Armazenamento de dados no LocalStorage.
+- Exportação de agendamentos em JSON.
+- Tema claro e escuro.
+- Relógio digital.
+- Sistema de lembretes e notificações.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- npm
+- JSON
+- LocalStorage
+- ViaCEP
+- BrasilAPI
+- Visual Studio Code
+
+## Estrutura do projeto
+
+```text
+Agenda pet/
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── servicos.json
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    ├── app.js
+    └── classes.js
+```
+
+## Como executar o projeto
+
+1. Abra a pasta do projeto no Visual Studio Code.
+2. Abra o terminal integrado.
+3. Instale as dependências com:
+
+```bash
+npm install
+```
+
+4. Inicie o sistema com:
+
+```bash
+npm start
+```
+
+5. O navegador abrirá o sistema AgendaPet.
+
+## Validação do JavaScript
+
+Para verificar a sintaxe dos arquivos JavaScript, execute:
+
+```bash
+npm run validar
+```
+
+## Armazenamento
+
+Os dados dos pets, agendamentos e preferências de tema são armazenados no LocalStorage do navegador.
+
+Os agendamentos também podem ser exportados em formato JSON.
+
+## APIs utilizadas
+
+- ViaCEP: consulta de endereço por CEP.
+- BrasilAPI: consulta de feriados nacionais.
+
+## Objetivo
+
+Desenvolver uma aplicação web para facilitar a organização dos atendimentos de um pet shop, aplicando conhecimentos de HTML, CSS, JavaScript, orientação a objetos e Node.js.
+
+## Projeto
+
+**Nome:** AgendaPet – Patinhas & Cia.
+
+**Tipo:** Projeto acadêmico.
+
+**Desenvolvimento:** Aplicação web.
