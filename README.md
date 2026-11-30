@@ -146,3 +146,28 @@ O desenvolvimento do AgendaPet foi organizado utilizando Git e GitHub, com branc
 ### Resultado da Sprint
 
 Sistema AgendaPet desenvolvido, testado e disponibilizado no GitHub.
+
+## Relatório de Testes e Correção de Bugs
+
+Durante o desenvolvimento do AgendaPet, foram realizados testes manuais no navegador e verificações de sintaxe com Node.js.
+
+### Testes realizados
+
+- Cadastro e armazenamento de pets.
+- Cadastro, edição e cancelamento de agendamentos.
+- Verificação de horários duplicados e conflitos de duração.
+- Consulta de CEP e preenchimento automático do endereço.
+- Consulta de feriados nacionais.
+- Pesquisa e filtros de agendamentos.
+- Alteração de status dos agendamentos.
+- Exportação dos dados em JSON.
+- Alternância entre tema claro e escuro.
+- Funcionamento do relógio e dos lembretes.
+
+### Correções realizadas
+
+Durante os testes, foram identificados e corrigidos problemas relacionados à validação dos formulários, aos conflitos de horários, ao carregamento dos serviços e à organização da interface.
+
+### Resultado
+
+Após as correções, os principais recursos do sistema foram testados e apresentaram o funcionamento esperado.
