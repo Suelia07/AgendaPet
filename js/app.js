@@ -1,4 +1,4 @@
-
+javascript
 import { Servico, ServicoEspecial } from "./classes.js";
 
 const formulario = document.getElementById("formPet");
@@ -85,6 +85,17 @@ formulario.addEventListener("submit", function(event) {
         raca: document.getElementById("raca").value,
         idade: document.getElementById("idade").value
     };
+
+    // VALIDAÇÃO DA IDADE DO PET
+
+    const idadePet = Number(pet.idade);
+
+    if (!Number.isFinite(idadePet) || idadePet <= 0) {
+        mensagem.textContent =
+            "⚠️ Informe uma idade válida para o pet, maior que zero.";
+
+        return;
+    }
 
     const pets = JSON.parse(localStorage.getItem("pets")) || [];
 
