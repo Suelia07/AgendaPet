@@ -113,3 +113,15 @@ npm run validar
 A validação verifica a sintaxe dos arquivos JavaScript `app.js` e `classes.js`.
 
 Também foram realizados testes manuais no navegador para conferir o cadastro de pets, agendamentos, filtros, edição, cancelamento e consultas de CEP e feriados.
+
+## Organização do Projeto
+
+O desenvolvimento do AgendaPet foi organizado utilizando Git e GitHub, com branches para separar as etapas de desenvolvimento e facilitar o controle das alterações.
+
+### Branches
+
+- `main`: versão principal e estável do projeto.
+- `feature-documentacao`: melhorias e atualizações da documentação.
+- `feature-interface`: melhorias na interface visual.
+- `feature-validacoes`: melhorias nas validações do sistema.
+

@@ -260,3 +260,20 @@ body.tema-escuro footer {
         padding: 10px 14px;
     }
 }
+/* Melhorias visuais da interface */
+button {
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #8b5cf6;
+    outline-offset: 2px;
+}
