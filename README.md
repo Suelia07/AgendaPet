@@ -125,3 +125,24 @@ O desenvolvimento do AgendaPet foi organizado utilizando Git e GitHub, com branc
 - `feature-interface`: melhorias na interface visual.
 - `feature-validacoes`: melhorias nas validações do sistema.
 
+## Planejamento da Sprint
+
+**Projeto:** AgendaPet – Patinhas & Cia.
+
+**Objetivo da Sprint:** Desenvolver um sistema web para gerenciamento de pets e agendamentos de serviços de pet shop.
+
+### Atividades realizadas
+
+- Estruturação do projeto com HTML, CSS e JavaScript.
+- Desenvolvimento do cadastro de pets.
+- Implementação do cadastro e gerenciamento de agendamentos.
+- Integração com APIs de CEP e feriados nacionais.
+- Implementação de filtros, edição e cancelamento.
+- Armazenamento local e exportação de dados em JSON.
+- Implementação de tema claro e escuro.
+- Criação de relógio digital e lembretes.
+- Testes, correções e documentação.
+
+### Resultado da Sprint
+
+Sistema AgendaPet desenvolvido, testado e disponibilizado no GitHub.
