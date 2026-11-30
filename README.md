@@ -104,3 +104,12 @@ Desenvolver uma aplicação web para facilitar a organização dos atendimentos 
 **Tipo:** Projeto acadêmico.
 
 **Desenvolvimento:** Aplicação web.
+## Testes e Validações
+
+O projeto foi verificado utilizando o Node.js por meio do comando:
+
+npm run validar
+
+A validação verifica a sintaxe dos arquivos JavaScript `app.js` e `classes.js`.
+
+Também foram realizados testes manuais no navegador para conferir o cadastro de pets, agendamentos, filtros, edição, cancelamento e consultas de CEP e feriados.
